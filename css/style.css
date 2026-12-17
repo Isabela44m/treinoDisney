@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body{
-    background-image: url("assets/img/fundo2.png");
+    background-image: url("../assets/img/fundo2.png");
     color: aliceblue;
     font-size: 15px;
 }
