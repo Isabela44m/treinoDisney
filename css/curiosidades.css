@@ -60,3 +60,33 @@ object-fit: cover;
     border-radius: 10px;
     border: 2px solid  rgb(0, 99, 174);
 }
+
+a{
+    padding: 10px;
+    color: rgb(3, 3, 139);
+    background-color: aqua;
+    border-radius: 5px;
+    text-decoration: none;
+
+}
+a:hover{
+    background-color: antiquewhite;
+    color: rgb(47, 6, 196);
+}
+
+footer{
+    background-color: rgb(21, 0, 67);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+#links{
+    display: flex;
+    gap:10px;
+}
+
+
+.textinho{
+color: rgb(37, 82, 245);
+font-size: 13px;
+}
